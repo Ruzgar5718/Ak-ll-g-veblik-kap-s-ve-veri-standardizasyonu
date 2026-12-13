@@ -1,0 +1,1 @@
+# Ak-ll-g-veblik-kap-s-ve-veri-standardizasyonu
